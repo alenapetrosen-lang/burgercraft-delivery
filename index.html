@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerCraft — Доставка вкусной еды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#top" class="logo-link">
+                <img src="logo.png" alt="BurgerCraft Logo" class="site-logo">
+            </a>
+            
+            <nav class="nav">
+                <a href="#menu">Меню</a>
+                <a href="#about">О нас</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <!-- Контакты и кнопка корзины в шапке (как на бизнес-сайтах) -->
+            <div class="header-right">
+                <div class="header-contacts">
+                    <a href="tel:+79990000000" class="header-phone">+7 (999) 000-00-00</a>
+                    <span class="header-schedule">Ежедневно с 10:00 до 23:00</span>
+                </div>
+                <button id="cart-btn" class="btn-primary">Корзина (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Горячие бургеры и крафтовая еда с доставкой</h1>
+            <p>Готовим из отборного мяса на живом огне. Быстро, сытно и невероятно вкусно!</p>
+            <a href="#menu" class="btn-primary btn-large">Смотреть меню</a>
+        </div>
+    </section>
+
+    <!-- Меню -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Наше меню</h2>
+            <div class="menu-grid">
+                <div class="card">
+                    <div class="card-img burger-1"></div>
+                    <h3>Бургер «Монстр»</h3>
+                    <p>Двойная говяжная котлета, сыр чеддер, бекон, фирменный соус.</p>
+                    <div class="card-footer">
+                        <span class="price">450 ₽</span>
+                        <button class="btn-card" onclick="addToCart('Бургер «Монстр»', 450)">В корзину</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img burger-2"></div>
+                    <h3>Бургер «Чикен Криспи»</h3>
+                    <p>Хрустящее куриное филе, салат айсберг, соус ранч.</p>
+                    <div class="card-footer">
+                        <span class="price">390 ₽</span>
+                        <button class="btn-card" onclick="addToCart('Бургер «Чикен Криспи»', 390)">В корзину</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img pizza-1"></div>
+                    <h3>Пицца «Пепперони»</h3>
+                    <p>Пикантная пепперони, моцарелла, фирменный томатный соус.</p>
+                    <div class="card-footer">
+                        <span class="price">590 ₽</span>
+                        <button class="btn-card" onclick="addToCart('Пицца «Пепперони»', 590)">В корзину</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img fries-1"></div>
+                    <h3>Картофель Фри</h3>
+                    <p>Золотистый хрустящий картофель с фирменной солью и соусом на выбор.</p>
+                    <div class="card-footer">
+                        <span class="price">200 ₽</span>
+                        <button class="btn-card" onclick="addToCart('Картофель Фри', 200)">В корзину</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img wings-1"></div>
+                    <h3>Крылышки BBQ</h3>
+                    <p>Сочные куриные крылья в глазури барбекю с кунжутом.</p>
+                    <div class="card-footer">
+                        <span class="price">350 ₽</span>
+                        <button class="btn-card" onclick="addToCart('Крылышки BBQ', 350)">В корзину</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img drink-1"></div>
+                    <h3>Фирменный Лимонад</h3>
+                    <p>Освежающий цитрусовый лимонад собственного приготовления (0.5 л).</p>
+                    <div class="card-footer">
+                        <span class="price">250 ₽</span>
+                        <button class="btn-card" onclick="addToCart('Фирменный Лимонад', 250)">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция «О нас» -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Почему выбирают BurgerCraft</h2>
+            <div class="about-grid">
+                <div class="about-item">
+                    <span>🔥</span>
+                    <h3>Живой огонь</h3>
+                    <p>Жарим котлеты на настоящем гриле без заморозки и полуфабрикатов.</p>
+                </div>
+                <div class="about-item">
+                    <span>⚡</span>
+                    <h3>Доставка 30 минут</h3>
+                    <p>Привезем заказ горячим в термосумке или подарим скидку на следующий.</p>
+                </div>
+                <div class="about-item">
+                    <span>🥩</span>
+                    <h3>Свежие продукты</h3>
+                    <p>Печем булочки бриошь каждое утро и используем фермерскую говядину.</p>
+                </div>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-box">
+                    <h3>15 000+</h3>
+                    <p>Довольных клиентов</p>
+                </div>
+                <div class="stat-box">
+                    <h3>30 мин</h3>
+                    <p>Среднее время доставки</p>
+                </div>
+                <div class="stat-box">
+                    <h3>100%</h3>
+                    <p>Натуральные ингредиенты</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-content">
+            <a href="#top" class="logo-link">
+                <img src="logo.png" alt="BurgerCraft Logo" class="site-logo footer-logo">
+            </a>
+            <p>Адрес кухни: ул. Крафтовая, д. 15 (Ежедневно с 10:00 до 23:00)</p>
+            <p>Телефон доставки: <a href="tel:+79990000000" class="phone-link">+7 (999) 000-00-00</a></p>
+            <p class="copyright">© 2026 BurgerCraft. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Всплывающее окно корзины -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-cart">&times;</span>
+            <h2>Ваш заказ</h2>
+            <ul id="cart-items" class="cart-list"></ul>
+            <div class="cart-total">Итого: <span id="total-price">0</span> ₽</div>
+            <button id="checkout-btn" class="btn-primary btn-full">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
